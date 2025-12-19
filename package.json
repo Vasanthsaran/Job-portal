@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "job-portal": "file:Walk-in-System/frontend",
+    "job-portal-backend": "file:Walk-in-System/backend"
+  }
+}
